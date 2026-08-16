@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+.pytest_cache/
+.venv/
+.git/
+.gitignore
+.env
+*.sqlite3
+*.db
+.coverage
+htmlcov/
+node_modules/
+frontend/
